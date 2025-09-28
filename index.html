@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="theme-color" content="#09f">
+  <title>Portfolio de AGC</title>
+
+  <!-- favicon -->
+  <link rel="icon" href="uclm logo.png" type="image/png">
+
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Portfolio de Alejandro González Cortijo, Ingeniero de Software">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Portfolio de AGC">
+  <meta property="og:description" content="Ingeniero de Software - proyectos y contacto.">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --bg: rgba(208,208,208,0.9);
+      --fg: #111;
+      --muted: #666;
+      --brand: #09f;
+      --border: #c9ced6;
+      --shadow: 0 6px 18px rgba(0,0,0,.08);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.5;
+      margin: 0;
+      padding: 0 1rem 3rem;
+    }
+
+    header nav {
+      display: flex;
+      gap: .75rem;
+      padding: .75rem 0;
+      flex-wrap: wrap;
+    }
+    header nav a { color: #0645ad; text-decoration: none; }
+    header nav a:hover { text-decoration: underline; }
+
+    main { max-width: 1100px; margin: 0 auto; }
+
+    /* Intro with photo sized to a normal, responsive width */
+    .intro {
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin: 1rem 0 2rem;
+    }
+    .intro > div { flex: 1 1 320px; }
+    .intro img {
+      width: clamp(160px, 28vw, 260px);
+      height: auto;
+      border-radius: var(--radius);
+      object-fit: cover;
+      box-shadow: var(--shadow);
+    }
+
+    /* Form styling */
+    form.contact-form { max-width: 760px; }
+    fieldset {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      margin: 1rem 0;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+    legend { font-weight: 700; }
+    label { display: block; font-weight: 600; margin-top: .75rem; }
+    input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+      width: 100%;
+      padding: .6rem .75rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-top: .35rem;
+      background: #fff;
+      outline: none;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px color-mix(in oklab, var(--brand) 30%, transparent);
+    }
+    input:invalid, select:invalid, textarea:invalid { border-color: #e57373; }
+    .help { color: var(--muted); font-size: .9rem; margin-top: .25rem; }
+    .checkbox-field { display: flex; align-items: center; gap: .5rem; margin-top: 1rem; }
+
+    .form-actions { display: flex; gap: .75rem; margin-top: 1rem; }
+    button {
+      padding: .65rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+    }
+    button[type="submit"] {
+      background: var(--brand);
+      color: #fff;
+      border-color: color-mix(in oklab, var(--brand) 80%, #000 0%);
+    }
+    button[disabled] { opacity: .6; cursor: not-allowed; }
+
+    /* Responsive embed */
+    .youtube-iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); box-shadow: var(--shadow); }
+  </style>
+
+</head>
+<body>
+
+  <!-- Navegación -->
+  <header>
+    <nav>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="https://www.linkedin.com/in/alejandro-gc-5937a0329" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://github.com/alexgc04" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Encabezado + imagen alineada a la derecha -->
+    <section class="intro">
+      <div>
+        <h1>Portfolio de Alejandro González Cortijo</h1>
+        <p><strong>Ingeniero de Software</strong> con 1 año de experiencia</p>
+      </div>
+   <img src="fotico.jpg"
+     alt="fotografía de Alejandro González Cortijo"
+     title="Foto de AGC"
+     loading="lazy" decoding="async">
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <ul>
+        <li>Esii</li>
+        <li>Maestranza Aérea</li>
+      </ul>
+    </section>
+
+    <!-- Tecnologías favoritas -->
+    <aside>
+      <header><h3>Tecnologías favoritas</h3></header>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ol>
+    </aside>
+
+    <!-- Proyectos -->
+    <section id="proyectos">
+      <h2>Proyectos realizados</h2>
+      <article>
+        <header><h4>Sitio Web Corporativo</h4></header>
+        <p>Desarrollo de un sitio Web corporativo con una interfaz amigable y moderna</p>
+        <footer><small>Tecnologías utilizadas: HTML, CSS, JavaScript</small></footer>
+      </article>
+    </section>
+
+    <!-- Formulario -->
+    <section>
+      <h2>Formulario de contacto</h2>
+      <form method="post" action="/" id="contact-form" class="contact-form">
+        <fieldset>
+          <legend>Información personal</legend>
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" autocomplete="name" minlength="2" maxlength="80" required>
+
+          <label for="em">E-mail:</label>
+          <input type="email" id="em" name="email" placeholder="a@a.es" autocomplete="email" inputmode="email" aria-describedby="email-help" required>
+          <small id="email-help" class="help">Usaré tu correo solo para responderte.</small>
+
+          <label for="tel">Teléfono:</label>
+          <input type="tel" id="tel" name="tel" placeholder="+34 600 123 456" autocomplete="tel" inputmode="tel" pattern="^\+?\d{7,15}$" aria-describedby="tel-help" title="Introduce un número de 7 a 15 dígitos (puede empezar por +)">
+          <small id="tel-help" class="help">Opcional. Formato: 7 a 15 dígitos, con o sin +.</small>
+        </fieldset>
+
+        <fieldset>
+          <legend>Otros</legend>
+          <label for="subject">Asunto:</label>
+          <input type="text" id="subject" name="subject" placeholder="Motivo del contacto" maxlength="120" required>
+
+          <label for="why">¿Sobre qué quieres contactar?</label>
+          <select name="why" id="why" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="trabajo">Trabajo</option>
+            <option value="consulta">Consulta</option>
+            <option value="otros">Otros</option>
+          </select>
+
+          <label for="lang-input">¿Qué lenguaje necesitas ayuda?</label>
+          <input list="lang" id="lang-input" name="lang" placeholder="Selecciona o escribe...">
+          <datalist id="lang">
+            <option value="JavaScript">
+            <option value="Python">
+            <option value="C++">
+            <option value="HTML">
+            <option value="CSS">
+          </datalist>
+
+          <label for="message">Mensaje:</label>
+          <textarea id="message" name="message" rows="5" maxlength="1000" placeholder="Cuéntame en qué puedo ayudarte" aria-describedby="msg-help" required></textarea>
+          <small id="msg-help" class="help">Procura dar detalles (plazos, tipo de proyecto, presupuesto, etc.).</small>
+
+          <label class="checkbox-field" for="terms">
+            <input type="checkbox" id="terms" name="terms" required>
+            Acepto los términos y condiciones
+          </label>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" disabled>Enviar contacto</button>
+          <button type="reset">Borrar formulario</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>Contacto:</summary>
+        <p>Enviando un correo a Alejandro.Gonzalez47@alu.uclm.es</p>
+      </details>
+      <details>
+        <summary>Nombre:</summary>
+        <p>Alejandro González Cortijo</p>
+      </details>
+    </section>
+
+    <!-- Multimedia -->
+    <section id="multimedia">
+      <h2>Multimedia</h2>
+      <iframe class="youtube-iframe"
+        src="https://www.youtube.com/embed/Zcb8yPEItwA"
+        title="Vídeo de ejemplo"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <!-- Modal -->
+    <section>
+      <h2>Diálogo modal</h2>
+      <dialog id="modal">
+        <h3>Se puede abrir un modal</h3>
+        <p>Es totalmente nativo</p>
+        <button id="cerrar">Cerrar</button>
+      </dialog>
+      <button id="show">Ver más información</button>
+    </section>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const modal = document.getElementById('modal');
+      const show = document.getElementById('show');
+      const cerrar = document.getElementById('cerrar');
+
+      show.addEventListener('click', () => modal.showModal());
+      cerrar.addEventListener('click', () => modal.close());
+
+      // UX: habilitar envío solo si se aceptan los términos
+      const terms = document.getElementById('terms');
+      const submitBtn = document.querySelector('#contact-form .form-actions button[type="submit"]');
+      if (terms && submitBtn) {
+        submitBtn.disabled = !terms.checked;
+        terms.addEventListener('change', () => {
+          submitBtn.disabled = !terms.checked;
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+
+
